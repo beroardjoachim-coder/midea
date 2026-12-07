@@ -7,51 +7,51 @@
     "score": -4,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:55+00:00",
+    "checked_at": "2026-12-07T23:52:09+00:00",
     "last_alert": null
   },
   "amazon_de": {
-    "status": "unavailable",
-    "product_ok": true,
-    "delivery_status": "positive",
-    "price": "1000€",
-    "score": -4,
+    "status": "wrong_product_or_unclear",
+    "product_ok": false,
+    "delivery_status": "unknown",
+    "price": "",
+    "score": 0,
     "alertable": false,
-    "fingerprint": "ddbbaa007134d872d59817113a4929b50dcb8c9c5004547dfc4d62f5ca915015",
-    "checked_at": "2026-12-07T10:15:39+00:00",
+    "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
+    "checked_at": "2026-12-07T23:51:54+00:00",
     "last_alert": null
   },
   "amazon_es": {
-    "status": "unavailable",
-    "product_ok": true,
-    "delivery_status": "positive",
-    "price": "2100€",
-    "score": -2,
+    "status": "wrong_product_or_unclear",
+    "product_ok": false,
+    "delivery_status": "unknown",
+    "price": "",
+    "score": 0,
     "alertable": false,
-    "fingerprint": "ad36edf9764f8553d3f20ca87fd5618f5968e6e9bbdefeada939474b849265ff",
-    "checked_at": "2026-12-07T10:15:40+00:00",
+    "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
+    "checked_at": "2026-12-07T23:51:54+00:00",
     "last_alert": null
   },
   "amazon_fr": {
-    "status": "unknown",
-    "product_ok": true,
-    "delivery_status": "positive",
-    "price": "1932€",
-    "score": 0,
+    "status": "wrong_product_or_unclear",
+    "product_ok": false,
+    "delivery_status": "assumed_ok",
+    "price": "",
+    "score": 1,
     "alertable": false,
-    "fingerprint": "4b53bd2538ead1a2722e428a69ac3102841673fce32944e4db96bf4500ea47c4",
-    "checked_at": "2026-12-07T10:15:40+00:00",
+    "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
+    "checked_at": "2026-12-07T23:51:54+00:00",
     "last_alert": null
   },
   "amazon_it": {
     "status": "unavailable",
     "product_ok": true,
     "delivery_status": "positive",
-    "price": "1000€",
-    "score": -2,
+    "price": "",
+    "score": 4,
     "alertable": false,
-    "fingerprint": "ddbbaa007134d872d59817113a4929b50dcb8c9c5004547dfc4d62f5ca915015",
-    "checked_at": "2026-12-07T10:15:39+00:00",
+    "fingerprint": "33619ffc30b3458c55e2c7563469055c0e7518b0e88cd2ac12be4507e5e90cda",
+    "checked_at": "2026-12-07T23:51:55+00:00",
     "last_alert": null
   },
   "bauhaus_de": {
@@ -62,7 +62,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:51+00:00",
+    "checked_at": "2026-12-07T23:52:05+00:00",
     "last_alert": null
   },
   "boulanger_fr": {
@@ -73,7 +73,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:15:43+00:00",
+    "checked_at": "2026-12-07T23:51:58+00:00",
     "last_alert": null
   },
   "bricoprive_fr": {
@@ -84,7 +84,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "9e7c4be1c8c3d80074201ab963eae6a0e7ba8c0077f0be1b4d72391ff2623eea",
-    "checked_at": "2026-12-07T10:16:12+00:00",
+    "checked_at": "2026-12-07T23:52:25+00:00",
     "last_alert": null
   },
   "castorama_fr": {
@@ -92,10 +92,10 @@
     "product_ok": true,
     "delivery_status": "positive",
     "price": "999€",
-    "score": 0,
+    "score": 4,
     "alertable": false,
     "fingerprint": "53f8f6b17352ff41309e14e056eb8c81109d86e2cda24426322c7bdabb8ab653",
-    "checked_at": "2026-12-07T10:15:43+00:00",
+    "checked_at": "2026-12-07T23:51:58+00:00",
     "last_alert": "2026-06-28T14:09:57+00:00"
   },
   "cdiscount": {
@@ -116,7 +116,7 @@
     "score": 3,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:12+00:00",
+    "checked_at": "2026-12-07T23:52:25+00:00",
     "last_alert": null
   },
   "ebay_fr": {
@@ -132,12 +132,12 @@
   "entratek_de": {
     "status": "available",
     "product_ok": true,
-    "delivery_status": "positive",
+    "delivery_status": "negative",
     "price": "609,00€",
-    "score": 8,
-    "alertable": true,
-    "fingerprint": "8e2be0761d5c50ba05a236bc9a1803b9525275f77ce70cd8bbcbc305fa452cc0",
-    "checked_at": "2026-12-07T10:15:56+00:00",
+    "score": 7,
+    "alertable": false,
+    "fingerprint": "cc691a01ca3e326254b6a22cf869a43c2c14aa96d8f116b95fc0e676feae09b8",
+    "checked_at": "2026-12-07T23:52:10+00:00",
     "last_alert": "2026-12-07T10:16:44+00:00"
   },
   "fnac_fr": {
@@ -148,7 +148,7 @@
     "score": 3,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:15:46+00:00",
+    "checked_at": "2026-12-07T23:51:59+00:00",
     "last_alert": null
   },
   "galaxus_fr": {
@@ -159,7 +159,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "9e7c4be1c8c3d80074201ab963eae6a0e7ba8c0077f0be1b4d72391ff2623eea",
-    "checked_at": "2026-12-07T10:15:43+00:00",
+    "checked_at": "2026-12-07T23:51:58+00:00",
     "last_alert": null
   },
   "geizhals": {
@@ -170,7 +170,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "541ed3e91bfa8da36cfbe463a66731105bbf384018be4ac4e79315e05d495ba6",
-    "checked_at": "2026-12-07T10:15:59+00:00",
+    "checked_at": "2026-12-07T23:52:13+00:00",
     "last_alert": null
   },
   "groupsumi_fr": {
@@ -181,7 +181,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "c1bfcbddb61cbdf8e825789746839658606a3f43404d01be92d93f82900e4481",
-    "checked_at": "2026-12-07T10:15:48+00:00",
+    "checked_at": "2026-12-07T23:52:03+00:00",
     "last_alert": null
   },
   "hornbach_de": {
@@ -192,7 +192,7 @@
     "score": -2,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:51+00:00",
+    "checked_at": "2026-12-07T23:52:05+00:00",
     "last_alert": null
   },
   "idealo_de": {
@@ -203,7 +203,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:56+00:00",
+    "checked_at": "2026-12-07T23:52:10+00:00",
     "last_alert": null
   },
   "idealo_fr": {
@@ -214,7 +214,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:12+00:00",
+    "checked_at": "2026-12-07T23:52:24+00:00",
     "last_alert": null
   },
   "kaufland_de": {
@@ -225,7 +225,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:53+00:00",
+    "checked_at": "2026-12-07T23:52:07+00:00",
     "last_alert": null
   },
   "leboncoin": {
@@ -236,7 +236,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:10+00:00",
+    "checked_at": "2026-12-07T23:52:24+00:00",
     "last_alert": null
   },
   "leroymerlin_fr": {
@@ -247,7 +247,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:15:43+00:00",
+    "checked_at": "2026-12-07T23:51:57+00:00",
     "last_alert": null
   },
   "manomano_fr": {
@@ -258,18 +258,18 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:15:46+00:00",
+    "checked_at": "2026-12-07T23:52:00+00:00",
     "last_alert": null
   },
   "maxoutil_fr": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
-    "delivery_status": "assumed_ok",
+    "delivery_status": "positive",
     "price": "",
-    "score": 1,
+    "score": 3,
     "alertable": false,
-    "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:15+00:00",
+    "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
+    "checked_at": "2026-12-07T23:52:29+00:00",
     "last_alert": null
   },
   "metro_fr": {
@@ -280,7 +280,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:15+00:00",
+    "checked_at": "2026-12-07T23:52:27+00:00",
     "last_alert": null
   },
   "midea_lu": {
@@ -291,7 +291,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "2a64bfefed2ac24b4663bfd35461ebcec2852202910448dbe4ef0ab5ac4d97e8",
-    "checked_at": "2026-12-07T10:15:46+00:00",
+    "checked_at": "2026-12-07T23:52:01+00:00",
     "last_alert": null
   },
   "obi_de": {
@@ -302,7 +302,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:49+00:00",
+    "checked_at": "2026-12-07T23:52:04+00:00",
     "last_alert": null
   },
   "pac_store_fr": {
@@ -313,7 +313,7 @@
     "score": -5,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:15:48+00:00",
+    "checked_at": "2026-12-07T23:52:02+00:00",
     "last_alert": null
   },
   "rakuten": {
@@ -334,7 +334,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:56+00:00",
+    "checked_at": "2026-12-07T23:52:10+00:00",
     "last_alert": null
   },
   "tado_shop": {
@@ -345,18 +345,18 @@
     "score": 2,
     "alertable": false,
     "fingerprint": "41b1fcaa7d01483f459f627ddad1f8deeef68a197bfe7b69e96fdb9e292b713d",
-    "checked_at": "2026-12-07T10:15:50+00:00",
+    "checked_at": "2026-12-07T23:52:03+00:00",
     "last_alert": null
   },
   "toom_de": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
-    "delivery_status": "unknown",
+    "delivery_status": "negative",
     "price": "",
     "score": 0,
     "alertable": false,
-    "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:53+00:00",
+    "fingerprint": "15d173bb5c1f25889a1b2508152041f385fc8ab7cfeb30ccc615cb502a4be588",
+    "checked_at": "2026-12-07T23:52:07+00:00",
     "last_alert": null
   },
   "ubaldi_fr": {
@@ -367,18 +367,18 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:12+00:00",
+    "checked_at": "2026-12-07T23:52:27+00:00",
     "last_alert": null
   },
   "amazon_nl": {
-    "status": "unknown",
-    "product_ok": true,
-    "delivery_status": "positive",
-    "price": "849,99€",
-    "score": 4,
+    "status": "wrong_product_or_unclear",
+    "product_ok": false,
+    "delivery_status": "unknown",
+    "price": "",
+    "score": 0,
     "alertable": false,
-    "fingerprint": "e6cf46670335659be505545a9aaba5676ec56da93b67a1e75334ed693b06ff36",
-    "checked_at": "2026-12-07T10:15:43+00:00",
+    "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
+    "checked_at": "2026-12-07T23:51:56+00:00",
     "last_alert": null
   },
   "otto_de": {
@@ -389,7 +389,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:01+00:00",
+    "checked_at": "2026-12-07T23:52:14+00:00",
     "last_alert": null
   },
   "computeruniverse_de": {
@@ -400,7 +400,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:15:59+00:00",
+    "checked_at": "2026-12-07T23:52:13+00:00",
     "last_alert": null
   },
   "expert_de": {
@@ -411,7 +411,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "15d173bb5c1f25889a1b2508152041f385fc8ab7cfeb30ccc615cb502a4be588",
-    "checked_at": "2026-12-07T10:16:04+00:00",
+    "checked_at": "2026-12-07T23:52:16+00:00",
     "last_alert": null
   },
   "mediamarkt_de": {
@@ -422,29 +422,29 @@
     "score": -1,
     "alertable": false,
     "fingerprint": "843398feb995682bb4b02951533fd841839358fe2332200d432e6f77d223bffa",
-    "checked_at": "2026-12-07T10:16:04+00:00",
+    "checked_at": "2026-12-07T23:52:18+00:00",
     "last_alert": null
   },
   "saturn_de": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
     "delivery_status": "negative",
-    "price": "599,80€",
+    "price": "599,99€",
     "score": -6,
     "alertable": false,
-    "fingerprint": "1d2798a7c8fcb9f4065c057fe20ee1a41eac4ca3ddfabc091b53b5a6cd344d57",
-    "checked_at": "2026-12-07T10:16:04+00:00",
+    "fingerprint": "fd1c4884a26644b28e32580bdba703fbea1774cf438e3e8584aec8f03e227657",
+    "checked_at": "2026-12-07T23:52:18+00:00",
     "last_alert": null
   },
   "conrad_de": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
-    "delivery_status": "unknown",
-    "price": "",
-    "score": 0,
+    "delivery_status": "positive",
+    "price": "394,12€",
+    "score": 5,
     "alertable": false,
-    "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:03+00:00",
+    "fingerprint": "09daa6bd8ade572a21110b514f041213581bb92cf16a43ef79f1c017cf01798c",
+    "checked_at": "2026-12-07T23:52:18+00:00",
     "last_alert": null
   },
   "globus_baumarkt_de": {
@@ -455,7 +455,7 @@
     "score": -4,
     "alertable": false,
     "fingerprint": "33619ffc30b3458c55e2c7563469055c0e7518b0e88cd2ac12be4507e5e90cda",
-    "checked_at": "2026-12-07T10:16:09+00:00",
+    "checked_at": "2026-12-07T23:52:21+00:00",
     "last_alert": null
   },
   "cdiscount_search": {
@@ -466,7 +466,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "ff11756687f9718e38bd07243a1c3492f654f540759232864a541b5c35d141c7",
-    "checked_at": "2026-12-07T10:16:09+00:00",
+    "checked_at": "2026-12-07T23:52:22+00:00",
     "last_alert": null
   },
   "rakuten_search": {
@@ -477,7 +477,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "9e7c4be1c8c3d80074201ab963eae6a0e7ba8c0077f0be1b4d72391ff2623eea",
-    "checked_at": "2026-12-07T10:16:34+00:00",
+    "checked_at": "2026-12-07T23:52:48+00:00",
     "last_alert": null
   },
   "ebay_fr_search": {
@@ -488,7 +488,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:07+00:00",
+    "checked_at": "2026-12-07T23:52:21+00:00",
     "last_alert": null
   },
   "bricodepot_fr": {
@@ -499,7 +499,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:17+00:00",
+    "checked_at": "2026-12-07T23:52:31+00:00",
     "last_alert": null
   },
   "electrodepot_fr": {
@@ -507,10 +507,10 @@
     "product_ok": false,
     "delivery_status": "positive",
     "price": "359€",
-    "score": -5,
+    "score": -1,
     "alertable": false,
     "fingerprint": "d787d82058e6879efe82f95554191bd6bd6683077264b0d861fba245c8ccfbcb",
-    "checked_at": "2026-12-07T10:16:18+00:00",
+    "checked_at": "2026-12-07T23:52:31+00:00",
     "last_alert": null
   },
   "but_fr": {
@@ -521,7 +521,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:18+00:00",
+    "checked_at": "2026-12-07T23:52:32+00:00",
     "last_alert": null
   },
   "conforama_fr": {
@@ -532,18 +532,18 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:20+00:00",
+    "checked_at": "2026-12-07T23:52:34+00:00",
     "last_alert": null
   },
   "auchan_fr": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
-    "delivery_status": "assumed_ok",
-    "price": "",
-    "score": 1,
+    "delivery_status": "positive",
+    "price": "881,99€",
+    "score": -5,
     "alertable": false,
-    "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:21+00:00",
+    "fingerprint": "43d2e877d4bab6357332e8ec2bb0608003673aa8063a629c91fa5565acd6bd15",
+    "checked_at": "2026-12-07T23:52:35+00:00",
     "last_alert": null
   },
   "carrefour_fr": {
@@ -554,7 +554,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:21+00:00",
+    "checked_at": "2026-12-07T23:52:35+00:00",
     "last_alert": null
   },
   "leclerc_fr": {
@@ -562,10 +562,10 @@
     "product_ok": false,
     "delivery_status": "assumed_ok",
     "price": "",
-    "score": 1,
+    "score": -1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:23+00:00",
+    "checked_at": "2026-12-07T23:52:37+00:00",
     "last_alert": null
   },
   "intermarche_fr": {
@@ -576,7 +576,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:24+00:00",
+    "checked_at": "2026-12-07T23:52:38+00:00",
     "last_alert": null
   },
   "laredoute_fr": {
@@ -587,7 +587,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
-    "checked_at": "2026-12-07T10:16:24+00:00",
+    "checked_at": "2026-12-07T23:52:38+00:00",
     "last_alert": null
   },
   "rueducommerce_fr": {
@@ -598,7 +598,7 @@
     "score": -1,
     "alertable": false,
     "fingerprint": "b50829289afc4f36a084f5e78167b456c5c886cd1f7462a73722e38f44bbd643",
-    "checked_at": "2026-12-07T10:16:28+00:00",
+    "checked_at": "2026-12-07T23:52:42+00:00",
     "last_alert": null
   },
   "ldlc_fr": {
@@ -609,7 +609,7 @@
     "score": 3,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:28+00:00",
+    "checked_at": "2026-12-07T23:52:42+00:00",
     "last_alert": null
   },
   "materiel_net_fr": {
@@ -620,7 +620,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:29+00:00",
+    "checked_at": "2026-12-07T23:52:45+00:00",
     "last_alert": null
   },
   "coolblue_fr": {
@@ -631,7 +631,7 @@
     "score": 1,
     "alertable": false,
     "fingerprint": "9e7c4be1c8c3d80074201ab963eae6a0e7ba8c0077f0be1b4d72391ff2623eea",
-    "checked_at": "2026-12-07T10:16:29+00:00",
+    "checked_at": "2026-12-07T23:52:43+00:00",
     "last_alert": null
   },
   "coolblue_be": {
@@ -642,7 +642,7 @@
     "score": 5,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:31+00:00",
+    "checked_at": "2026-12-07T23:52:45+00:00",
     "last_alert": null
   },
   "bol_nl": {
@@ -653,7 +653,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:31+00:00",
+    "checked_at": "2026-12-07T23:52:46+00:00",
     "last_alert": null
   },
   "gamma_nl": {
@@ -664,7 +664,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:32+00:00",
+    "checked_at": "2026-12-07T23:52:48+00:00",
     "last_alert": null
   },
   "praxis_nl": {
@@ -675,7 +675,7 @@
     "score": -6,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:36+00:00",
+    "checked_at": "2026-12-07T23:52:50+00:00",
     "last_alert": null
   },
   "hubo_be": {
@@ -686,7 +686,7 @@
     "score": -5,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:36+00:00",
+    "checked_at": "2026-12-07T23:52:50+00:00",
     "last_alert": null
   },
   "brico_be": {
@@ -697,18 +697,18 @@
     "score": -5,
     "alertable": false,
     "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
-    "checked_at": "2026-12-07T10:16:36+00:00",
+    "checked_at": "2026-12-07T23:52:52+00:00",
     "last_alert": null
   },
   "mediamarkt_es": {
     "status": "wrong_product_or_unclear",
     "product_ok": false,
     "delivery_status": "positive",
-    "price": "629,00€",
-    "score": 5,
+    "price": "579,00€",
+    "score": 1,
     "alertable": false,
-    "fingerprint": "76669e849b9e37e8803f3c49bfed4a372c76341dc913e1cac2da844476e5bd06",
-    "checked_at": "2026-12-07T10:16:39+00:00",
+    "fingerprint": "1f2e11976ed4848ac473a58da15edd3012c754a501fc2122116fb8b648fb3b40",
+    "checked_at": "2026-12-07T23:52:53+00:00",
     "last_alert": "2026-11-26T21:57:30+00:00"
   },
   "leroymerlin_es": {
@@ -719,7 +719,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:38+00:00",
+    "checked_at": "2026-12-07T23:52:52+00:00",
     "last_alert": null
   },
   "carrefour_es": {
@@ -730,19 +730,19 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:39+00:00",
+    "checked_at": "2026-12-07T23:52:53+00:00",
     "last_alert": null
   },
   "mediamarkt_it": {
     "status": "available",
     "product_ok": true,
     "delivery_status": "positive",
-    "price": "1025,35€",
+    "price": "546,18€",
     "score": 10,
     "alertable": true,
-    "fingerprint": "09f4597898a955197bc9fb36bdce2ed186a3bab8c95fd52fcc180de331428f47",
-    "checked_at": "2026-12-07T10:16:41+00:00",
-    "last_alert": "2026-12-07T10:16:45+00:00"
+    "fingerprint": "aab86efd4548dc9fa148deae2aedbd37487ac91900db5531bfd4ca71b9ca1ad2",
+    "checked_at": "2026-12-07T23:52:57+00:00",
+    "last_alert": "2026-12-07T23:52:59+00:00"
   },
   "leroymerlin_it": {
     "status": "wrong_product_or_unclear",
@@ -752,7 +752,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:41+00:00",
+    "checked_at": "2026-12-07T23:52:55+00:00",
     "last_alert": null
   },
   "joybuy": {
@@ -763,7 +763,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
-    "checked_at": "2026-12-07T10:16:43+00:00",
+    "checked_at": "2026-12-07T23:52:56+00:00",
     "last_alert": null
   },
   "aliexpress": {
@@ -774,7 +774,7 @@
     "score": 0,
     "alertable": false,
     "fingerprint": "c0d9f4c4e141052d2e5047d39c66e59a1cfd0af3d54a22e2ca66f7ff276cbb42",
-    "checked_at": "2026-12-07T10:16:44+00:00",
+    "checked_at": "2026-12-07T23:52:58+00:00",
     "last_alert": "2026-11-05T03:09:42+00:00"
   }
 }
