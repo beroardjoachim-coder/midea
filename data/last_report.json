@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T22:57:18+00:00",
+  "checked_at": "2026-12-27T02:17:38+00:00",
   "sites_count": 68,
   "alerts_sent": [
     "mediamarkt_it"
@@ -10,59 +10,26 @@
       "name": "Amazon FR",
       "country": "FR",
       "url": "https://www.amazon.fr/dp/B0CY2YW8BT",
-      "checked_at": "2026-12-26T22:56:23+00:00",
-      "status": "unknown",
+      "checked_at": "2026-12-27T02:16:35+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "positive",
-      "score": 0,
-      "price": "1699€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "porta split",
-        "12000 btu",
-        "3.5 kw"
-      ],
-      "excluded_hits": [
-        "télécommande",
-        "accessoire",
-        "tuyau",
-        "hose",
-        "filtre"
-      ],
-      "available_hits": [
-        "ajouter au panier",
-        "au panier",
-        "disponible",
-        "en stock",
-        "acheter"
-      ],
-      "unavailable_hits": [
-        "rupture",
-        "indisponible",
-        "non disponible"
-      ],
-      "delivery_positive_hits": [
-        "livraison",
-        "livré",
-        "expédié",
-        "france"
-      ],
+      "product_ok": false,
+      "delivery_status": "assumed_ok",
+      "score": 1,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
+      "excluded_hits": [],
+      "available_hits": [],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [],
       "delivery_negative_hits": [],
-      "enabled_buy_buttons": 1,
+      "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 1699€",
-        "signaux dispo: ajouter au panier, au panier, disponible, en stock, acheter",
-        "signaux rupture: rupture, indisponible, non disponible",
-        "signaux livraison: livraison, livré, expédié, france",
-        "boutons achat actifs: 1"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "37dac36909aee2e4a1cdd23ec677fd25dcdda0b4a351d9bd59c4eab6f0e89b2d",
+      "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
       "last_alert": null
     },
     {
@@ -70,50 +37,26 @@
       "name": "Amazon DE",
       "country": "DE",
       "url": "https://www.amazon.de/dp/B0CY2YW8BT",
-      "checked_at": "2026-12-26T22:56:22+00:00",
-      "status": "unavailable",
+      "checked_at": "2026-12-27T02:16:36+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "positive",
-      "score": -4,
-      "price": "1000€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "porta split",
-        "12000 btu",
-        "12.000 btu",
-        "3.5 kw"
-      ],
-      "excluded_hits": [
-        "télécommande",
-        "accessoire",
-        "tuyau",
-        "filter"
-      ],
+      "product_ok": false,
+      "delivery_status": "unknown",
+      "score": 0,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
+      "excluded_hits": [],
       "available_hits": [],
-      "unavailable_hits": [
-        "nicht verfügbar",
-        "ausverkauft"
-      ],
-      "delivery_positive_hits": [
-        "livraison",
-        "livré",
-        "versand",
-        "lieferung"
-      ],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 1000€",
-        "signaux rupture: nicht verfügbar, ausverkauft",
-        "signaux livraison: livraison, livré, versand, lieferung"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "ddbbaa007134d872d59817113a4929b50dcb8c9c5004547dfc4d62f5ca915015",
+      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
       "last_alert": null
     },
     {
@@ -121,50 +64,26 @@
       "name": "Amazon ES",
       "country": "ES",
       "url": "https://www.amazon.es/dp/B0CY2YW8BT",
-      "checked_at": "2026-12-26T22:56:23+00:00",
-      "status": "unavailable",
+      "checked_at": "2026-12-27T02:16:35+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "positive",
-      "score": -2,
-      "price": "0900€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "porta split",
-        "12000 btu",
-        "3.5 kw"
-      ],
-      "excluded_hits": [
-        "télécommande",
-        "accessoire",
-        "tuyau"
-      ],
-      "available_hits": [
-        "disponible",
-        "comprar"
-      ],
-      "unavailable_hits": [
-        "no disponible"
-      ],
-      "delivery_positive_hits": [
-        "livraison",
-        "livré",
-        "envío"
-      ],
+      "product_ok": false,
+      "delivery_status": "unknown",
+      "score": 0,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
+      "excluded_hits": [],
+      "available_hits": [],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 0900€",
-        "signaux dispo: disponible, comprar",
-        "signaux rupture: no disponible",
-        "signaux livraison: livraison, livré, envío"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "565162761c61ad9d14028fb515536f2d19b24aef49028fcedb912dc23afeab19",
+      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
       "last_alert": null
     },
     {
@@ -172,52 +91,26 @@
       "name": "Amazon IT",
       "country": "IT",
       "url": "https://www.amazon.it/dp/B0CY2YW8BT",
-      "checked_at": "2026-12-26T22:56:22+00:00",
-      "status": "unavailable",
+      "checked_at": "2026-12-27T02:16:36+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "positive",
-      "score": -2,
-      "price": "0900€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "porta split",
-        "12000 btu",
-        "3.5 kw"
-      ],
-      "excluded_hits": [
-        "télécommande",
-        "accessoire",
-        "tuyau"
-      ],
-      "available_hits": [
-        "disponibile",
-        "acquista"
-      ],
-      "unavailable_hits": [
-        "non disponibile"
-      ],
-      "delivery_positive_hits": [
-        "livraison",
-        "livré",
-        "france",
-        "spedizione",
-        "consegna"
-      ],
+      "product_ok": false,
+      "delivery_status": "unknown",
+      "score": 0,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
+      "excluded_hits": [],
+      "available_hits": [],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 0900€",
-        "signaux dispo: disponibile, acquista",
-        "signaux rupture: non disponibile",
-        "signaux livraison: livraison, livré, france, spedizione, consegna"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "565162761c61ad9d14028fb515536f2d19b24aef49028fcedb912dc23afeab19",
+      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
       "last_alert": null
     },
     {
@@ -225,46 +118,26 @@
       "name": "Amazon NL",
       "country": "NL/EU",
       "url": "https://www.amazon.nl/s?k=midea+portasplit",
-      "checked_at": "2026-12-26T22:56:26+00:00",
-      "status": "unknown",
+      "checked_at": "2026-12-27T02:16:38+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "positive",
-      "score": 4,
-      "price": "849,99€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "porta split",
-        "12000 btu"
-      ],
-      "excluded_hits": [
-        "accessoire",
-        "filter"
-      ],
-      "available_hits": [
-        "winkelwagen",
-        "in winkelwagen",
-        "op voorraad"
-      ],
+      "product_ok": false,
+      "delivery_status": "unknown",
+      "score": 0,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
+      "excluded_hits": [],
+      "available_hits": [],
       "unavailable_hits": [],
-      "delivery_positive_hits": [
-        "bezorging",
-        "levering"
-      ],
+      "delivery_positive_hits": [],
       "delivery_negative_hits": [],
-      "enabled_buy_buttons": 1,
+      "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 849,99€",
-        "signaux dispo: winkelwagen, in winkelwagen, op voorraad",
-        "signaux livraison: bezorging, levering",
-        "boutons achat actifs: 1"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "e6cf46670335659be505545a9aaba5676ec56da93b67a1e75334ed693b06ff36",
+      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
       "last_alert": null
     },
     {
@@ -272,7 +145,7 @@
       "name": "Castorama France",
       "country": "FR",
       "url": "https://www.castorama.fr/climatiseur-portasplit-midea-reversible-3500w/8431312260509_CAFR.prd",
-      "checked_at": "2026-12-26T22:56:26+00:00",
+      "checked_at": "2026-12-27T02:16:40+00:00",
       "status": "unknown",
       "alertable": false,
       "product_ok": true,
@@ -289,18 +162,15 @@
       ],
       "excluded_hits": [
         "télécommande",
-        "accessoire",
         "tuyau",
         "filtre"
       ],
       "available_hits": [
         "ajouter au panier",
         "au panier",
-        "disponible",
-        "acheter"
+        "disponible"
       ],
       "unavailable_hits": [
-        "rupture",
         "non disponible"
       ],
       "delivery_positive_hits": [
@@ -313,8 +183,8 @@
       "reasons": [
         "produit exact probable",
         "prix détecté: 999€",
-        "signaux dispo: ajouter au panier, au panier, disponible, acheter",
-        "signaux rupture: rupture, non disponible",
+        "signaux dispo: ajouter au panier, au panier, disponible",
+        "signaux rupture: non disponible",
         "signaux livraison: livraison, livraison à domicile, france",
         "boutons achat actifs: 1"
       ],
@@ -327,7 +197,7 @@
       "name": "Leroy Merlin France",
       "country": "FR",
       "url": "https://www.leroymerlin.fr/produits/climatiseur-split-mobile-reversible-portasplit-midea-par-optimea-93857579.html",
-      "checked_at": "2026-12-26T22:56:25+00:00",
+      "checked_at": "2026-12-27T02:16:38+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -354,7 +224,7 @@
       "name": "Boulanger France",
       "country": "FR",
       "url": "https://www.boulanger.com/ref/1216685",
-      "checked_at": "2026-12-26T22:56:26+00:00",
+      "checked_at": "2026-12-27T02:16:39+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -381,7 +251,7 @@
       "name": "Fnac France",
       "country": "FR",
       "url": "https://www.fnac.com/MIDEA-Climatiseur-Split-Mobile-Reversible-Froid-Chaud-3500W-12000BTU-WiFi-deshumidificateur-ventilateur-jusqu-a-40m2-kit-fenetre-inclus/a21457105/w-4",
-      "checked_at": "2026-12-26T22:56:28+00:00",
+      "checked_at": "2026-12-27T02:16:41+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -411,7 +281,7 @@
       "name": "ManoMano France",
       "country": "FR",
       "url": "https://www.manomano.fr/p/midea-climatiseur-split-mobile-reversible-froid-chaud-3500w12000btu-wifi-deshumidificateur-ventilateur-jusqua-40m2-kit-fenetre-inclus-83810402",
-      "checked_at": "2026-12-26T22:56:28+00:00",
+      "checked_at": "2026-12-27T02:16:41+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -438,7 +308,7 @@
       "name": "Galaxus France",
       "country": "FR",
       "url": "https://www.galaxus.fr/fr/s2/product/midea-porta-split-42-m-12000-btuh-climatiseur-40851329",
-      "checked_at": "2026-12-26T22:56:26+00:00",
+      "checked_at": "2026-12-27T02:16:39+00:00",
       "status": "error",
       "alertable": false,
       "product_ok": false,
@@ -466,7 +336,7 @@
       "name": "PAC Store France",
       "country": "FR",
       "url": "https://www.pac-store.fr/boutique/MIDEA-Climatiseur-mobile-PortaSplit-3-5-kW-R32-p671790674",
-      "checked_at": "2026-12-26T22:56:31+00:00",
+      "checked_at": "2026-12-27T02:16:44+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -499,7 +369,7 @@
       "name": "GroupSumi France",
       "country": "FR/EU",
       "url": "https://groupsumi.fr/chauffage/climatisation/climatiseur-mobile/climatiseur-et-deshumidificateur-portable-4-en-1-midea-portasplit-3-5-kw-13907811",
-      "checked_at": "2026-12-26T22:56:32+00:00",
+      "checked_at": "2026-12-27T02:16:44+00:00",
       "status": "unknown",
       "alertable": false,
       "product_ok": true,
@@ -549,7 +419,7 @@
       "name": "tado Shop EU",
       "country": "EU",
       "url": "https://shop.tado.com/en/products/midea-portasplit-mobile-split-air-conditioner-3-5-kw",
-      "checked_at": "2026-12-26T22:56:32+00:00",
+      "checked_at": "2026-12-27T02:16:46+00:00",
       "status": "unknown",
       "alertable": false,
       "product_ok": true,
@@ -593,7 +463,7 @@
       "name": "Midea Luxembourg",
       "country": "LU",
       "url": "https://www.midea.lu/climatiseur-portasplit-midea-12000-btu/",
-      "checked_at": "2026-12-26T22:56:29+00:00",
+      "checked_at": "2026-12-27T02:16:42+00:00",
       "status": "error",
       "alertable": false,
       "product_ok": false,
@@ -621,50 +491,26 @@
       "name": "OBI Allemagne",
       "country": "DE",
       "url": "https://www.obi.de/p/8620890/midea-mobile-split-klimaanlage-portasplit",
-      "checked_at": "2026-12-26T22:56:33+00:00",
-      "status": "unknown",
+      "checked_at": "2026-12-27T02:16:45+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
-      "delivery_status": "negative",
-      "score": 5,
-      "price": "749,00€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "12000 btu",
-        "12.000 btu",
-        "3,5 kw",
-        "3500 w"
-      ],
+      "product_ok": false,
+      "delivery_status": "unknown",
+      "score": 0,
+      "price": "",
+      "exact_hits": [],
+      "model_hits": [],
       "excluded_hits": [],
-      "available_hits": [
-        "in den warenkorb",
-        "lieferbar"
-      ],
-      "unavailable_hits": [
-        "nicht verfügbar"
-      ],
-      "delivery_positive_hits": [
-        "versand",
-        "lieferung"
-      ],
-      "delivery_negative_hits": [
-        "abholung"
-      ],
-      "enabled_buy_buttons": 7,
+      "available_hits": [],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [],
+      "delivery_negative_hits": [],
+      "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
-        "prix détecté: 749,00€",
-        "signaux dispo: in den warenkorb, lieferbar",
-        "signaux rupture: nicht verfügbar",
-        "signaux livraison: versand, lieferung",
-        "signaux livraison négatifs: abholung",
-        "boutons achat actifs: 7"
+        "produit exact non confirmé"
       ],
       "error": "",
-      "fingerprint": "1134af7220a4252d40aed705ddcadbbd2f41c5f8496a6b7e8b054cedc248de49",
+      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
       "last_alert": null
     },
     {
@@ -672,7 +518,7 @@
       "name": "Bauhaus Allemagne",
       "country": "DE",
       "url": "https://www.bauhaus.info/klimaanlagen/midea-klimasplitgeraet-portasplit-12000-btu/p/31934233",
-      "checked_at": "2026-12-26T22:56:34+00:00",
+      "checked_at": "2026-12-27T02:16:47+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -699,7 +545,7 @@
       "name": "Hornbach Allemagne",
       "country": "DE",
       "url": "https://www.hornbach.de/suche/sortiment/midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:35+00:00",
+      "checked_at": "2026-12-27T02:16:47+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -732,7 +578,7 @@
       "name": "Toom Allemagne",
       "country": "DE",
       "url": "https://toom.de/suche/?search=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:37+00:00",
+      "checked_at": "2026-12-27T02:16:49+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -765,7 +611,7 @@
       "name": "Kaufland Allemagne",
       "country": "DE",
       "url": "https://www.kaufland.de/s/?search_value=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:36+00:00",
+      "checked_at": "2026-12-27T02:16:49+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -792,7 +638,7 @@
       "name": "Alternate Allemagne",
       "country": "DE",
       "url": "https://www.alternate.de/Midea/PortaSplit-Klimager%C3%A4t/html/product/100144936",
-      "checked_at": "2026-12-26T22:56:37+00:00",
+      "checked_at": "2026-12-27T02:16:51+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -822,7 +668,7 @@
       "name": "Entratek Allemagne",
       "country": "DE",
       "url": "https://www.entratek-shop.de/p/midea-portasplit-klimaanlage-mobile-waermepumpe-kuehlen-a-heizen-a-12000-btu-3-5kw",
-      "checked_at": "2026-12-26T22:56:40+00:00",
+      "checked_at": "2026-12-27T02:16:52+00:00",
       "status": "available",
       "alertable": false,
       "product_ok": true,
@@ -866,7 +712,7 @@
       "name": "Raleo Allemagne",
       "country": "DE",
       "url": "https://raleo.de/item/klima/midea-porta-split-klimageraet-3-500w-eek-a-portasplit/",
-      "checked_at": "2026-12-26T22:56:38+00:00",
+      "checked_at": "2026-12-27T02:16:52+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -893,7 +739,7 @@
       "name": "Idealo Allemagne",
       "country": "DE",
       "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/204374464_-portasplit-3-5-kw-midea.html",
-      "checked_at": "2026-12-26T22:56:39+00:00",
+      "checked_at": "2026-12-27T02:16:52+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -920,26 +766,49 @@
       "name": "Geizhals DE/AT",
       "country": "DE/AT",
       "url": "https://geizhals.de/midea-comfee-porta-split-a3201826.html",
-      "checked_at": "2026-12-26T22:56:41+00:00",
-      "status": "wrong_product_or_unclear",
+      "checked_at": "2026-12-27T02:16:56+00:00",
+      "status": "unknown",
       "alertable": false,
-      "product_ok": false,
-      "delivery_status": "unknown",
-      "score": 0,
+      "product_ok": true,
+      "delivery_status": "negative",
+      "score": 1,
       "price": "",
-      "exact_hits": [],
-      "model_hits": [],
-      "excluded_hits": [],
-      "available_hits": [],
+      "exact_hits": [
+        "midea"
+      ],
+      "model_hits": [
+        "portasplit",
+        "porta split",
+        "porta-split",
+        "12000 btu",
+        "12.000 btu",
+        "3,5 kw",
+        "3500 w"
+      ],
+      "excluded_hits": [
+        "filter"
+      ],
+      "available_hits": [
+        "lieferbar"
+      ],
       "unavailable_hits": [],
-      "delivery_positive_hits": [],
-      "delivery_negative_hits": [],
+      "delivery_positive_hits": [
+        "versand",
+        "lieferung"
+      ],
+      "delivery_negative_hits": [
+        "nur abholung",
+        "abholung"
+      ],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact non confirmé"
+        "produit exact probable",
+        "signaux dispo: lieferbar",
+        "signaux livraison: versand, lieferung",
+        "signaux livraison négatifs: nur abholung, abholung"
       ],
       "error": "",
-      "fingerprint": "e21fd2e4d73a8c3623e8398e326ec6e00fbfaca270988078faf8f26d3d2b2844",
+      "fingerprint": "541ed3e91bfa8da36cfbe463a66731105bbf384018be4ac4e79315e05d495ba6",
       "last_alert": null
     },
     {
@@ -947,7 +816,7 @@
       "name": "Otto DE recherche",
       "country": "DE",
       "url": "https://www.otto.de/suche/midea%20portasplit/",
-      "checked_at": "2026-12-26T22:56:43+00:00",
+      "checked_at": "2026-12-27T02:16:57+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -974,7 +843,7 @@
       "name": "Computeruniverse DE recherche",
       "country": "DE",
       "url": "https://www.computeruniverse.net/de/search?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:42+00:00",
+      "checked_at": "2026-12-27T02:16:55+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1001,7 +870,7 @@
       "name": "Expert DE recherche",
       "country": "DE",
       "url": "https://www.expert.de/search?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:45+00:00",
+      "checked_at": "2026-12-27T02:16:59+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1036,56 +905,7 @@
       "name": "MediaMarkt DE recherche",
       "country": "DE",
       "url": "https://www.mediamarkt.de/de/search.html?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:46+00:00",
-      "status": "unknown",
-      "alertable": false,
-      "product_ok": true,
-      "delivery_status": "negative",
-      "score": 3,
-      "price": "1299,00€",
-      "exact_hits": [
-        "midea"
-      ],
-      "model_hits": [
-        "portasplit",
-        "12000 btu",
-        "3500 w"
-      ],
-      "excluded_hits": [
-        "filter"
-      ],
-      "available_hits": [
-        "in den warenkorb",
-        "lieferbar",
-        "sofort lieferbar"
-      ],
-      "unavailable_hits": [],
-      "delivery_positive_hits": [
-        "versand",
-        "lieferung"
-      ],
-      "delivery_negative_hits": [
-        "abholung"
-      ],
-      "enabled_buy_buttons": 12,
-      "reasons": [
-        "produit exact probable",
-        "prix détecté: 1299,00€",
-        "signaux dispo: in den warenkorb, lieferbar, sofort lieferbar",
-        "signaux livraison: versand, lieferung",
-        "signaux livraison négatifs: abholung",
-        "boutons achat actifs: 12"
-      ],
-      "error": "",
-      "fingerprint": "90d0cbb0c90fa1d03b0acd2b3846448cfe6d7b655cad2f0ecea703ef311a16ad",
-      "last_alert": null
-    },
-    {
-      "id": "saturn_de",
-      "name": "Saturn DE recherche",
-      "country": "DE",
-      "url": "https://www.saturn.de/de/search.html?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:47+00:00",
+      "checked_at": "2026-12-27T02:17:03+00:00",
       "status": "unknown",
       "alertable": false,
       "product_ok": true,
@@ -1129,11 +949,59 @@
       "last_alert": null
     },
     {
+      "id": "saturn_de",
+      "name": "Saturn DE recherche",
+      "country": "DE",
+      "url": "https://www.saturn.de/de/search.html?query=midea%20portasplit",
+      "checked_at": "2026-12-27T02:17:03+00:00",
+      "status": "unknown",
+      "alertable": false,
+      "product_ok": true,
+      "delivery_status": "negative",
+      "score": 3,
+      "price": "1299,00€",
+      "exact_hits": [
+        "midea"
+      ],
+      "model_hits": [
+        "portasplit",
+        "3500 w"
+      ],
+      "excluded_hits": [
+        "filter"
+      ],
+      "available_hits": [
+        "in den warenkorb",
+        "lieferbar",
+        "sofort lieferbar"
+      ],
+      "unavailable_hits": [],
+      "delivery_positive_hits": [
+        "versand",
+        "lieferung"
+      ],
+      "delivery_negative_hits": [
+        "abholung"
+      ],
+      "enabled_buy_buttons": 10,
+      "reasons": [
+        "produit exact probable",
+        "prix détecté: 1299,00€",
+        "signaux dispo: in den warenkorb, lieferbar, sofort lieferbar",
+        "signaux livraison: versand, lieferung",
+        "signaux livraison négatifs: abholung",
+        "boutons achat actifs: 10"
+      ],
+      "error": "",
+      "fingerprint": "90d0cbb0c90fa1d03b0acd2b3846448cfe6d7b655cad2f0ecea703ef311a16ad",
+      "last_alert": null
+    },
+    {
       "id": "conrad_de",
       "name": "Conrad DE recherche",
       "country": "DE",
       "url": "https://www.conrad.de/de/search.html?search=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:46+00:00",
+      "checked_at": "2026-12-27T02:17:00+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1160,7 +1028,7 @@
       "name": "Globus Baumarkt DE recherche",
       "country": "DE",
       "url": "https://www.globus-baumarkt.de/search?sSearch=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:51+00:00",
+      "checked_at": "2026-12-27T02:17:07+00:00",
       "status": "unavailable",
       "alertable": false,
       "product_ok": true,
@@ -1201,29 +1069,41 @@
       "name": "Cdiscount recherche",
       "country": "FR",
       "url": "https://www.cdiscount.com/search/10/midea+portasplit.html",
-      "checked_at": "2026-12-26T22:56:48+00:00",
-      "status": "wrong_product_or_unclear",
+      "checked_at": "2026-12-27T02:17:04+00:00",
+      "status": "unknown",
       "alertable": false,
-      "product_ok": false,
-      "delivery_status": "assumed_ok",
-      "score": 3,
-      "price": "",
-      "exact_hits": [],
-      "model_hits": [],
-      "excluded_hits": [],
-      "available_hits": [
-        "disponible"
+      "product_ok": true,
+      "delivery_status": "positive",
+      "score": 0,
+      "price": "699,99€",
+      "exact_hits": [
+        "midea"
       ],
+      "model_hits": [
+        "portasplit",
+        "12000 btu",
+        "3500 w"
+      ],
+      "excluded_hits": [
+        "télécommande",
+        "tuyau",
+        "hose",
+        "filtre"
+      ],
+      "available_hits": [],
       "unavailable_hits": [],
-      "delivery_positive_hits": [],
+      "delivery_positive_hits": [
+        "livraison"
+      ],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact non confirmé",
-        "signaux dispo: disponible"
+        "produit exact probable",
+        "prix détecté: 699,99€",
+        "signaux livraison: livraison"
       ],
       "error": "",
-      "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
+      "fingerprint": "601ec3539401132fb2475a184ff31aed02676bd49fb0160b8309ffca58ffe519",
       "last_alert": null
     },
     {
@@ -1231,7 +1111,7 @@
       "name": "Rakuten recherche",
       "country": "FR",
       "url": "https://fr.shopping.rakuten.com/search/midea+portasplit",
-      "checked_at": "2026-12-26T22:56:51+00:00",
+      "checked_at": "2026-12-27T02:17:07+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1270,7 +1150,7 @@
       "name": "eBay France recherche",
       "country": "FR/EU",
       "url": "https://www.ebay.fr/sch/i.html?_nkw=midea+portasplit",
-      "checked_at": "2026-12-26T22:56:49+00:00",
+      "checked_at": "2026-12-27T02:17:06+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1297,7 +1177,7 @@
       "name": "Leboncoin recherche Paris",
       "country": "FR",
       "url": "https://www.leboncoin.fr/recherche?text=midea%20portasplit&locations=Paris__48.8566_2.3522_10000_5000",
-      "checked_at": "2026-12-26T22:56:51+00:00",
+      "checked_at": "2026-12-27T02:17:07+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1324,7 +1204,7 @@
       "name": "Idealo France",
       "country": "FR",
       "url": "https://www.idealo.fr/prix/204374464/midea-portasplit-3-5-kw.html",
-      "checked_at": "2026-12-26T22:56:52+00:00",
+      "checked_at": "2026-12-27T02:17:09+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1351,7 +1231,7 @@
       "name": "Darty recherche",
       "country": "FR",
       "url": "https://www.darty.com/nav/recherche?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:54+00:00",
+      "checked_at": "2026-12-27T02:17:10+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1381,7 +1261,7 @@
       "name": "Ubaldi recherche",
       "country": "FR",
       "url": "https://www.ubaldi.com/recherche/midea%20portasplit.php",
-      "checked_at": "2026-12-26T22:56:54+00:00",
+      "checked_at": "2026-12-27T02:17:10+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1408,7 +1288,7 @@
       "name": "Metro FR recherche",
       "country": "FR",
       "url": "https://www.metro.fr/search?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:54+00:00",
+      "checked_at": "2026-12-27T02:17:10+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1435,7 +1315,7 @@
       "name": "Brico Privé recherche",
       "country": "FR",
       "url": "https://www.bricoprive.com/recherche?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:52+00:00",
+      "checked_at": "2026-12-27T02:17:09+00:00",
       "status": "error",
       "alertable": false,
       "product_ok": false,
@@ -1463,7 +1343,7 @@
       "name": "Maxoutil recherche",
       "country": "FR",
       "url": "https://www.maxoutil.com/recherche?controller=search&s=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:55+00:00",
+      "checked_at": "2026-12-27T02:17:12+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1490,16 +1370,18 @@
       "name": "Brico Dépôt recherche",
       "country": "FR",
       "url": "https://www.bricodepot.fr/catalogue/search/?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:57+00:00",
+      "checked_at": "2026-12-27T02:17:15+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
       "delivery_status": "positive",
-      "score": 3,
+      "score": -3,
       "price": "1000€",
       "exact_hits": [],
       "model_hits": [],
-      "excluded_hits": [],
+      "excluded_hits": [
+        "filtre"
+      ],
       "available_hits": [
         "disponible"
       ],
@@ -1525,7 +1407,7 @@
       "name": "Electro Dépôt recherche",
       "country": "FR",
       "url": "https://www.electrodepot.fr/catalogsearch/result/?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:57+00:00",
+      "checked_at": "2026-12-27T02:17:14+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1574,7 +1456,7 @@
       "name": "BUT recherche",
       "country": "FR",
       "url": "https://www.but.fr/recherche?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:57+00:00",
+      "checked_at": "2026-12-27T02:17:13+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1601,7 +1483,7 @@
       "name": "Conforama recherche",
       "country": "FR",
       "url": "https://www.conforama.fr/recherche?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:56:58+00:00",
+      "checked_at": "2026-12-27T02:17:15+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1628,26 +1510,47 @@
       "name": "Auchan recherche",
       "country": "FR",
       "url": "https://www.auchan.fr/recherche?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:00+00:00",
+      "checked_at": "2026-12-27T02:17:18+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
-      "delivery_status": "assumed_ok",
-      "score": 1,
-      "price": "",
-      "exact_hits": [],
-      "model_hits": [],
-      "excluded_hits": [],
-      "available_hits": [],
-      "unavailable_hits": [],
-      "delivery_positive_hits": [],
+      "delivery_status": "positive",
+      "score": -5,
+      "price": "369,98€",
+      "exact_hits": [
+        "midea"
+      ],
+      "model_hits": [
+        "portasplit"
+      ],
+      "excluded_hits": [
+        "accessoire",
+        "filtre",
+        "filter"
+      ],
+      "available_hits": [
+        "ajouter au panier",
+        "au panier",
+        "disponible"
+      ],
+      "unavailable_hits": [
+        "indisponible"
+      ],
+      "delivery_positive_hits": [
+        "livraison"
+      ],
       "delivery_negative_hits": [],
-      "enabled_buy_buttons": 0,
+      "enabled_buy_buttons": 56,
       "reasons": [
-        "produit exact non confirmé"
+        "produit exact non confirmé",
+        "prix détecté: 369,98€",
+        "signaux dispo: ajouter au panier, au panier, disponible",
+        "signaux rupture: indisponible",
+        "signaux livraison: livraison",
+        "boutons achat actifs: 56"
       ],
       "error": "",
-      "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
+      "fingerprint": "be41e8369e30401058c08034af0ef1022476c735c0b0ef8f98549ed696f5afd9",
       "last_alert": null
     },
     {
@@ -1655,7 +1558,7 @@
       "name": "Carrefour recherche",
       "country": "FR",
       "url": "https://www.carrefour.fr/s?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:00+00:00",
+      "checked_at": "2026-12-27T02:17:17+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1682,23 +1585,29 @@
       "name": "E.Leclerc recherche",
       "country": "FR",
       "url": "https://www.e.leclerc/recherche?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:00+00:00",
+      "checked_at": "2026-12-27T02:17:19+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
       "delivery_status": "assumed_ok",
-      "score": 1,
+      "score": -1,
       "price": "",
       "exact_hits": [],
       "model_hits": [],
       "excluded_hits": [],
-      "available_hits": [],
-      "unavailable_hits": [],
+      "available_hits": [
+        "disponible"
+      ],
+      "unavailable_hits": [
+        "indisponible"
+      ],
       "delivery_positive_hits": [],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact non confirmé"
+        "produit exact non confirmé",
+        "signaux dispo: disponible",
+        "signaux rupture: indisponible"
       ],
       "error": "",
       "fingerprint": "56917b14caa77e7288312257e9fdd0770b2ec5c48019dcb64fdd4e0b48120dba",
@@ -1709,7 +1618,7 @@
       "name": "Intermarché recherche",
       "country": "FR",
       "url": "https://www.intermarche.com/recherche/midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:01+00:00",
+      "checked_at": "2026-12-27T02:17:19+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1736,7 +1645,7 @@
       "name": "La Redoute recherche",
       "country": "FR",
       "url": "https://www.laredoute.fr/ppdp/prod-?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:03+00:00",
+      "checked_at": "2026-12-27T02:17:20+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1763,7 +1672,7 @@
       "name": "Rue du Commerce recherche",
       "country": "FR",
       "url": "https://www.rueducommerce.fr/recherche/midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:05+00:00",
+      "checked_at": "2026-12-27T02:17:23+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1809,7 +1718,7 @@
       "name": "LDLC recherche",
       "country": "FR",
       "url": "https://www.ldlc.com/recherche/midea%20portasplit/",
-      "checked_at": "2026-12-26T22:57:06+00:00",
+      "checked_at": "2026-12-27T02:17:23+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1830,14 +1739,16 @@
       ],
       "unavailable_hits": [],
       "delivery_positive_hits": [
-        "livraison"
+        "livraison",
+        "livré",
+        "france"
       ],
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
         "produit exact non confirmé",
         "signaux dispo: disponible",
-        "signaux livraison: livraison"
+        "signaux livraison: livraison, livré, france"
       ],
       "error": "",
       "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
@@ -1848,7 +1759,7 @@
       "name": "Materiel.net recherche",
       "country": "FR",
       "url": "https://www.materiel.net/recherche/midea%20portasplit/",
-      "checked_at": "2026-12-26T22:57:04+00:00",
+      "checked_at": "2026-12-27T02:17:23+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1882,7 +1793,7 @@
       "name": "Coolblue France recherche",
       "country": "FR/NL/BE",
       "url": "https://www.coolblue.fr/recherche?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:03+00:00",
+      "checked_at": "2026-12-27T02:17:21+00:00",
       "status": "error",
       "alertable": false,
       "product_ok": false,
@@ -1910,7 +1821,7 @@
       "name": "Coolblue Belgique recherche",
       "country": "BE",
       "url": "https://www.coolblue.be/fr/recherche?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:06+00:00",
+      "checked_at": "2026-12-27T02:17:24+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1945,7 +1856,7 @@
       "name": "Bol.com recherche",
       "country": "NL/BE",
       "url": "https://www.bol.com/nl/nl/s/?searchtext=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:07+00:00",
+      "checked_at": "2026-12-27T02:17:26+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1972,7 +1883,7 @@
       "name": "Gamma NL recherche",
       "country": "NL",
       "url": "https://www.gamma.nl/assortiment/zoeken?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:08+00:00",
+      "checked_at": "2026-12-27T02:17:26+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -1999,7 +1910,7 @@
       "name": "Praxis NL recherche",
       "country": "NL",
       "url": "https://www.praxis.nl/search?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:10+00:00",
+      "checked_at": "2026-12-27T02:17:27+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2032,7 +1943,7 @@
       "name": "Hubo Belgique recherche",
       "country": "BE",
       "url": "https://www.hubo.be/fr/recherche.html?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:10+00:00",
+      "checked_at": "2026-12-27T02:17:28+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2065,7 +1976,7 @@
       "name": "Brico Belgique recherche",
       "country": "BE",
       "url": "https://www.brico.be/fr/search?text=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:11+00:00",
+      "checked_at": "2026-12-27T02:17:30+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2102,13 +2013,13 @@
       "name": "MediaMarkt ES recherche",
       "country": "ES",
       "url": "https://www.mediamarkt.es/es/search.html?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:13+00:00",
+      "checked_at": "2026-12-27T02:17:31+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
       "delivery_status": "positive",
-      "score": 1,
-      "price": "709,78€",
+      "score": 5,
+      "price": "668,02€",
       "exact_hits": [
         "midea"
       ],
@@ -2120,9 +2031,7 @@
         "disponible",
         "añadir al carrito"
       ],
-      "unavailable_hits": [
-        "no disponible"
-      ],
+      "unavailable_hits": [],
       "delivery_positive_hits": [
         "envío",
         "entrega"
@@ -2131,14 +2040,13 @@
       "enabled_buy_buttons": 12,
       "reasons": [
         "produit exact non confirmé",
-        "prix détecté: 709,78€",
+        "prix détecté: 668,02€",
         "signaux dispo: disponible, añadir al carrito",
-        "signaux rupture: no disponible",
         "signaux livraison: envío, entrega",
         "boutons achat actifs: 12"
       ],
       "error": "",
-      "fingerprint": "d8642da5bcace0581a51f6bd4de6ac44d0245621a4d5b36c31251378100fcb38",
+      "fingerprint": "20d2e089d3e0efabe7431c5d6d3d55395ace716ea98ecea0714238f7bfdd4444",
       "last_alert": "2026-11-26T21:57:30+00:00"
     },
     {
@@ -2146,7 +2054,7 @@
       "name": "Leroy Merlin ES recherche",
       "country": "ES",
       "url": "https://www.leroymerlin.es/search?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:13+00:00",
+      "checked_at": "2026-12-27T02:17:30+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2173,7 +2081,7 @@
       "name": "Carrefour ES recherche",
       "country": "ES",
       "url": "https://www.carrefour.es/?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:13+00:00",
+      "checked_at": "2026-12-27T02:17:31+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2200,13 +2108,13 @@
       "name": "MediaWorld IT recherche",
       "country": "IT",
       "url": "https://www.mediaworld.it/it/search.html?query=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:16+00:00",
+      "checked_at": "2026-12-27T02:17:36+00:00",
       "status": "available",
       "alertable": true,
       "product_ok": true,
       "delivery_status": "positive",
       "score": 10,
-      "price": "499,90€",
+      "price": "520,00€",
       "exact_hits": [
         "midea"
       ],
@@ -2229,21 +2137,21 @@
       "enabled_buy_buttons": 1,
       "reasons": [
         "produit exact probable",
-        "prix détecté: 499,90€",
+        "prix détecté: 520,00€",
         "signaux dispo: comprar, disponibile",
         "signaux livraison: spedizione, consegna",
         "boutons achat actifs: 1"
       ],
       "error": "",
-      "fingerprint": "153f4b080c3e94a3e4c77dd96e2ffa99e6d19fe4ca56a3d3f3674b076c590d65",
-      "last_alert": "2026-12-26T22:57:18+00:00"
+      "fingerprint": "78984b3770c8bec588fd2b08a610ef717a256d7c879cb5d4a0c887991d0183be",
+      "last_alert": "2026-12-27T02:17:38+00:00"
     },
     {
       "id": "leroymerlin_it",
       "name": "Leroy Merlin IT recherche",
       "country": "IT",
       "url": "https://www.leroymerlin.it/ricerca?q=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:15+00:00",
+      "checked_at": "2026-12-27T02:17:33+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2270,7 +2178,7 @@
       "name": "Joybuy recherche",
       "country": "CN/EU",
       "url": "https://www.joybuy.com/search?keywords=midea%20portasplit",
-      "checked_at": "2026-12-26T22:57:17+00:00",
+      "checked_at": "2026-12-27T02:17:35+00:00",
       "status": "wrong_product_or_unclear",
       "alertable": false,
       "product_ok": false,
@@ -2297,19 +2205,18 @@
       "name": "AliExpress recherche",
       "country": "CN/EU",
       "url": "https://www.aliexpress.com/wholesale?SearchText=midea+portasplit",
-      "checked_at": "2026-12-26T22:57:18+00:00",
-      "status": "unknown",
+      "checked_at": "2026-12-27T02:17:37+00:00",
+      "status": "wrong_product_or_unclear",
       "alertable": false,
-      "product_ok": true,
+      "product_ok": false,
       "delivery_status": "positive",
-      "score": 0,
+      "score": -5,
       "price": "",
       "exact_hits": [
         "midea"
       ],
       "model_hits": [
-        "portasplit",
-        "12000 btu"
+        "portasplit"
       ],
       "excluded_hits": [
         "remote",
@@ -2323,11 +2230,11 @@
       "delivery_negative_hits": [],
       "enabled_buy_buttons": 0,
       "reasons": [
-        "produit exact probable",
+        "produit exact non confirmé",
         "signaux livraison: delivery"
       ],
       "error": "",
-      "fingerprint": "c0d9f4c4e141052d2e5047d39c66e59a1cfd0af3d54a22e2ca66f7ff276cbb42",
+      "fingerprint": "c08144b503dae35ebd381b4d76b135002b650315b13d3d996fdc1a291686858d",
       "last_alert": "2026-11-05T03:09:42+00:00"
     }
   ]
